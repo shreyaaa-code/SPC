@@ -1,10 +1,8 @@
 #include <stdio.h>
-
 int main()
 {
     int marks[5], i, total = 0, highest, lowest;
     float average;
-
     for (i = 0; i < 5; i++) {
         printf("Enter marks of student %d: ", i + 1);
         scanf("%d", &marks[i]);
@@ -20,7 +18,7 @@ int main()
             lowest = marks[i];
     }
 
-    average = total / 5.0f;
+    average = total / 5.0;
 
     printf("Total = %d\n", total);
     printf("Average = %.2f\n", average);
